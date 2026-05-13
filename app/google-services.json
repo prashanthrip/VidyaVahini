@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "587663797387",
+    "project_id": "vidyavahini-b218f",
+    "storage_bucket": "vidyavahini-b218f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:587663797387:android:4f6aa8a572b41f802df88e",
+        "android_client_info": {
+          "package_name": "com.example.vidyavahini"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkzr8fYNomWn7vZqr-7N9w7yD-kQrhv5E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
